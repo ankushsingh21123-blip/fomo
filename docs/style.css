@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{background:#f6f5ef;color:#152f2a;margin:auto;max-width:78rem;padding:0 6vw;font:1rem/1.5 system-ui,sans-serif}
+header,footer,.actions,nav,.item{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.4rem 0}
+header{border-bottom:1px solid #c3ccc3}
+b{font:bold 2.25rem/1 Georgia;letter-spacing:-.09em}b span{color:#cb4725}
+header time,footer,small{font-size:.88rem;color:#50625d}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.06}
+h1{font-size:clamp(2.6rem,7vw,5.8rem);letter-spacing:-.055em;margin:0}
+h2{margin:0 0 1.7rem;font-size:1.7rem;letter-spacing:-.04em}
+.intro{margin:3.8rem 0 2.7rem}
+p{max-width:34rem;color:#43564e}
+.layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(17rem,1fr);gap:7%}
+form{min-width:0;padding:1.65rem;background:#fffefa;border-radius:1rem;border:1px solid #d9ddd4}
+label{display:block;margin:1rem 0;font-size:.9rem;font-weight:550}
+button,input,select{font:inherit;min-width:0;min-height:44px;border-radius:.5rem;color:inherit;max-width:100%}
+input,select{font-size:1rem;padding:.6rem;border:1px solid #afbbb1;background:white;display:block;width:100%;margin-top:.3rem}
+button{cursor:pointer;background:transparent;border:1px solid #a3b6ab;padding:.5rem .9rem}
+button[aria-pressed=true],#add{background:#18483e;color:white;border-color:#18483e}
+button:enabled:hover{background:#d0e9ae;color:#0c382e}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid #bc4517;outline-offset:3px}
+#status{margin:.65rem 0 0;font-size:.9rem}
+#list{margin:1.4rem 0;border-top:1px solid #c3ccc3}
+article{border-bottom:1px solid #c3ccc3;padding:1.15rem 0}
+h3{font-size:1.2rem;line-height:1.35;margin:.4rem 0;overflow-wrap:anywhere}
+article .actions{gap:.5rem;margin-top:.7rem}
+article button{font-size:.9rem;padding:.4rem .75rem}
+.empty{padding:1.3rem 0 2rem}
+.empty h2{margin-bottom:.4rem}.empty p{margin:.3rem 0 1.3rem}
+a{color:#185848;text-underline-offset:.22rem}
+footer{border-top:1px solid #c3ccc3;margin-top:4rem}
+@media(max-width:750px){.layout{grid-template-columns:1fr;gap:2rem}.intro{margin:2rem 0}form{padding:1.1rem}footer{margin-top:2rem}nav{gap:.4rem}nav button{padding:.45rem .55rem}}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5ef">
+<title>Fomo | Events and deadlines</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><b>fomo<span>.</span></b><time id="today"></time></header>
+<main>
+<div class="intro"><h1>On the horizon</h1>
+<p>Save events and deadlines on this device. Export open items to your calendar for a reminder 30 minutes before each one.</p></div>
+<div class="layout">
+<section aria-label="Schedule">
+<nav aria-label="Show items"><button id="open" aria-pressed="true">Open</button><button id="done" aria-pressed="false">Completed</button></nav>
+<div id="list"></div>
+<button id="export" disabled>Export open items (.ics)</button>
+</section>
+<form id="editor">
+<h2 id="heading">Add to your list</h2>
+<label>Title<input id="title" required maxlength="140" placeholder="Design workshop"></label>
+<label>Type<select id="kind"><option>Event</option><option>Deadline</option></select></label>
+<label>Local date and time<input type="datetime-local" required id="when" min="1900-01-01T00:00" max="9998-12-31T23:59"></label>
+<label id="span">Duration in minutes<input type="number" min="1" max="1440" required id="minutes" value="60"></label>
+<div class="actions"><button id="add">Add item</button><button type="button" id="cancel" hidden>Cancel</button></div>
+<p role="status" id="status"></p>
+</form>
+</div>
+<footer><span id="zone"></span><a href="https://github.com/ankushsingh21123-blip/fomo">Source and help</a></footer>
+</main>
+</body></html>
